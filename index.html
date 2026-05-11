@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Blood Donor Finder System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Blood Donor Finder System</h1>
+    <p>Find blood donors quickly and easily</p>
+</header>
+
+<div class="container">
+    <div class="box">
+        <h2>Add Donor Details</h2>
+
+        <input type="text" id="donorName" placeholder="Enter Donor Name">
+
+        <select id="bloodGroup">
+            <option value="">Select Blood Group</option>
+            <option>A+</option>
+            <option>A-</option>
+            <option>B+</option>
+            <option>B-</option>
+            <option>O+</option>
+            <option>O-</option>
+            <option>AB+</option>
+            <option>AB-</option>
+        </select>
+
+        <input type="text" id="location" placeholder="Enter Location">
+        <input type="text" id="contact" placeholder="Enter Contact Number">
+
+        <button onclick="addDonor()">Add Donor</button>
+    </div>
+
+    <div class="box">
+        <h2>Search Blood Donor</h2>
+
+        <select id="searchGroup">
+            <option value="">Select Blood Group</option>
+            <option>A+</option>
+            <option>A-</option>
+            <option>B+</option>
+            <option>B-</option>
+            <option>O+</option>
+            <option>O-</option>
+            <option>AB+</option>
+            <option>AB-</option>
+        </select>
+
+        <button onclick="searchDonor()">Search Donor</button>
+    </div>
+
+    <div class="box">
+        <h2>Available Donors</h2>
+        <div id="donorList"></div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
